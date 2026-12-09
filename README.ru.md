@@ -3,7 +3,7 @@
 # mercurius-media-docs
 
 Небольшой HTTP-сервис на Python: текст офисных документов и PDF и новые файлы `docx`, `xlsx` и `pptx` по простому
-описанию в JSON. Сервис [Меркурия](https://github.com/opencck/mercurius), работает и сам по себе. С сервисом агент читает
+описанию в JSON. Сервис [Меркуриуса (Меркурия)](https://github.com/opencck/mercurius), работает и сам по себе. С сервисом агент читает
 присланные документы и делает документы по просьбе; без него агент тоже работает — просто без инструмента документов, а
 библиотеки не лежат в его песочнице.
 
@@ -63,7 +63,7 @@ docker build -t mercurius-media-docs .
 docker run --rm -e MEDIA_DOCS_TOKEN=$(openssl rand -hex 32) -p 8092:8092 mercurius-media-docs
 ```
 
-В Меркурии сервис — в профиле compose `media-docs`: добавьте его в `COMPOSE_PROFILES` и задайте `MEDIA_DOCS_TOKEN` в
+В Меркуриусе сервис — в профиле compose `media-docs`: добавьте его в `COMPOSE_PROFILES` и задайте `MEDIA_DOCS_TOKEN` в
 `.env`.
 
 ## Разработка

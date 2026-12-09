@@ -69,7 +69,7 @@
 - CI (`.github/workflows/ci.yml`): одна задача, Python 3.12, ставит `poppler-utils`, затем `pip install` и
   `sh check.sh`; изменения только в `*.md` CI не запускают.
 
-## Связь с Меркурием
+## Связь с Меркуриусом
 
 - Профиль compose — `media-docs`: добавить в `COMPOSE_PROFILES`.
 - `.env`: `MEDIA_DOCS_TOKEN` (пусто — сервиса нет, документы только сохраняются), `MEDIA_DOCS_URL` (по умолчанию
