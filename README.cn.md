@@ -4,7 +4,7 @@
 
 # mercurius-media-docs
 
-一个用 Python 编写的小型 HTTP 服务：提取办公文档和 PDF 的文本，并根据纯 JSON 描述生成新的 `docx`、`xlsx` 和 `pptx` 文件。它是 [Mercurius](https://github.com/opencck/mercurius) 的一个模块，也可以单独使用。有了该模块，智能体可以读取收到的文档，并按需制作文档；没有它智能体照样能工作，
+一个用 Python 编写的小型 HTTP 服务：提取办公文档和 PDF 的文本，并根据纯 JSON 描述生成新的 `docx`、`xlsx` 和 `pptx` 文件。它是 [Mercurius](https://github.com/opencck/mercurius) 的一个服务，也可以单独使用。有了该服务，智能体可以读取收到的文档，并按需制作文档；没有它智能体照样能工作，
 只是没有文档工具，而且这些库不会进入智能体的沙箱。
 
 ## API

@@ -3,8 +3,8 @@
 # mercurius-media-docs
 
 A small HTTP service in Python: the text of office documents and PDF, and new `docx`, `xlsx` and `pptx` files made
-from a plain JSON description. It is a module of [Mercurius](https://github.com/opencck/mercurius) and can be used on
-its own. With the module the agent reads documents it receives and makes documents on request; without it the agent
+from a plain JSON description. It is a service of [Mercurius](https://github.com/opencck/mercurius) and can be used on
+its own. With the service the agent reads documents it receives and makes documents on request; without it the agent
 works too, it just has no documents tool, and the libraries stay out of the agent's sandbox.
 
 ## API
